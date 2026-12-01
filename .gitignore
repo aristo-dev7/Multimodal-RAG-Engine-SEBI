@@ -4,3 +4,4 @@ qdrant_db/
 data/
 __pycache__/
 .pytest_cache/
+run.py
