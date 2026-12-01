@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "read": {
+      "*": "allow",
+      ".env": "deny",
+      "data/**": "deny",
+      "qdrant_db/**": "deny"
+    }
+  },
+  "agent": {
+    "review": {
+      "description": "Read-only code auditor for git diffs",
+      "mode": "subagent",
+      "tools": {
+        "write": false,
+        "edit": false
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+.env
+.venv/
+qdrant_db/
+data/
+__pycache__/
+.pytest_cache/
